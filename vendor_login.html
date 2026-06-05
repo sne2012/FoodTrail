@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vendor Login - TasteTrail</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body class="auth-page">
+  <div class="auth-container">
+    <form id="loginForm" class="auth-form" method="POST" action="vendor_login.php">
+      <h2><i class="fas fa-store"></i> Vendor Login</h2>
+
+      <div class="input-group">
+        <i class="fas fa-envelope"></i>
+        <input type="email" id="login-email" name="email" placeholder="Email" required />
+        <div id="login-email-error" class="error-msg"></div>
+      </div>
+
+      <div class="input-group">
+        <i class="fas fa-lock"></i>
+        <input type="password" id="login-password" name="password" placeholder="Password" required />
+        <span class="toggle-password" onclick="togglePassword('login-password', this)">
+          <i class="fas fa-eye"></i>
+        </span>
+        <div id="login-password-error" class="error-msg"></div>
+      </div>
+
+      
+
+      <button type="submit" class="auth-btn">Login</button>
+
+      <p class="auth-footer">Don't have an account? <a href="vendor_register.html" class="green-link">Register</a></p>
+     <p style="text-align:center; margin-top: 10px;">
+  <a class="forgot-link" href="#" onclick="openForgotModal()">Forgot Password?</a>
+</p>
+
+    </form>
+  </div>
+
+<!-- Forgot Password Modal -->
+<div class="modal" id="forgotModal">
+  <div class="modal-card">
+    <span class="modal-close" onclick="closeForgotModal()">&times;</span>
+
+    <!-- Step 1: Email Input -->
+    <div id="forgotStep1">
+      <h3 class="modal-title">Forgot Password</h3>
+      <p class="modal-desc">Enter your registered vendor email</p>
+      <div class="input-group">
+        <input type="email" id="forgotEmail" placeholder="Email" required />
+      </div>
+      <div id="emailError" class="error-msg"></div>
+      <button onclick="checkVendorEmail()">Next</button>
+    </div>
+
+    <!-- Step 2: Reset Password -->
+    <div id="forgotStep2" style="display:none;">
+      <h3 class="modal-title">Set New Password</h3>
+
+      <div class="input-group">
+        <input type="password" id="newPassword" placeholder="New Password" />
+        <span class="toggle-password" onclick="togglePassword('newPassword', this)">
+          <i class="fas fa-eye"></i>
+        </span>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="confirmPassword" placeholder="Confirm Password" />
+        <span class="toggle-password" onclick="togglePassword('confirmPassword', this)">
+          <i class="fas fa-eye"></i>
+        </span>
+      </div>
+
+      <div id="resetError" class="error-msg"></div>
+      <div id="resetSuccess" class="success-msg"></div>
+      <button onclick="resetVendorPassword()">Reset Password</button>
+    </div>
+  </div>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Register - TasteTrail</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body class="auth-page">
+  <div class="auth-container">
+    <form class="auth-form" action="register.php" method="POST" id="registerForm" novalidate>
+      <h2><i class="fas fa-user-plus"></i> Register</h2>
+
+      <div class="input-group"><i class="fas fa-user"></i>
+        <input type="text" name="username" id="username" placeholder="Full Name" required />
+        <small id="username-error" class="error-msg"></small>
+      </div>
+
+      <div class="input-group"><i class="fas fa-envelope"></i>
+        <input type="email" name="email" id="email" placeholder="Email" required />
+        <small id="email-error" class="error-msg"></small>
+      </div>
+
+      <div class="input-group"><i class="fas fa-phone"></i>
+        <input type="text" name="phone" id="phone" placeholder="Phone Number" required />
+        <small id="phone-error" class="error-msg"></small>
+      </div>
+
+      <div class="input-group"><i class="fas fa-map-marker-alt"></i>
+        <input type="text" name="address" id="address" placeholder="Address" required />
+        <small id="address-error" class="error-msg"></small>
+      </div>
+
+      <div class="input-group"><i class="fas fa-seedling"></i>
+        <input type="text" name="diet" id="diet" placeholder="Diet Preference" required />
+        <small id="diet-error" class="error-msg"></small>
+      </div>
+
+      <div class="input-group"><i class="fas fa-lock"></i>
+        <input type="password" name="password" id="register-password" placeholder="Password" required />
+        <span class="toggle-password" onclick="togglePassword('register-password', this)">
+          <i class="fas fa-eye"></i>
+        </span>
+        <small id="register-password-error" class="error-msg"></small>
+        <div id="password-strength" class="password-strength"></div>
+      </div>
+
+      <div class="input-group"><i class="fas fa-lock"></i>
+        <input type="password" name="confirm_password" id="confirm-password" placeholder="Confirm Password" required />
+        <span class="toggle-password" onclick="togglePassword('confirm-password', this)">
+          <i class="fas fa-eye"></i>
+        </span>
+        <small id="confirm-password-error" class="error-msg"></small>
+      </div>
+
+      <button type="submit" class="auth-btn">Register</button>
+      <p>Already have an account? <a href="login.html" class="green-link">Login</a>
+</p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us - TasteTrail</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+ <nav class="navbar">
+      <div class="logo animated-logo">
+        <i class="fas fa-utensils"></i>
+        <span class="brand-name">FlavorFindr</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.php">Home</a></li>
+        <li><a href="menu.php">Menu</a></li>
+
+        <li><a href="discover.php">Discover</a></li>
+        <li><a href="order.html">Orders</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+       <li><a href="role_select.html">Login</a></li>
+
+       <li><button id="theme-toggle" class="theme-toggle"><i class="fas fa-moon"></i></button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact-section" data-aos="fade-up">
+    <h2 class="section-title">Get In Touch</h2>
+    <form class="contact-form glassy">
+      <div class="input-group">
+        <i class="fas fa-user"></i>
+        <input type="text" placeholder="Your Name" required>
+      </div>
+      <div class="input-group">
+        <i class="fas fa-envelope"></i>
+        <input type="email" placeholder="Your Email" required>
+      </div>
+      <div class="input-group">
+        <i class="fas fa-comment-dots"></i>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+      </div>
+      <button class="auth-btn">Send Message</button>
+    </form>
+
+    <div class="map-container" data-aos="fade-up">
+      <iframe src="https://maps.google.com/maps?q=mumbai&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="300" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>AOS.init({ once: true, duration: 800 });</script>
+</body>
+</html>
